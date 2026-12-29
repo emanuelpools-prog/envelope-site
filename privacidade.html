@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacidade · Privacy · Privacidad — Envelope</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="pagina" id="topo">
+
+<header>
+  <p class="marca"><a href="index.html">Envelope · Sobre</a></p>
+  <h1><span lang="pt-BR">Privacidade</span> <span class="separador" aria-hidden="true">·</span> <span lang="en">Privacy</span> <span class="separador" aria-hidden="true">·</span> <span lang="es">Privacidad</span></h1>
+  <nav aria-label="Idioma · Language · Idioma">
+    <ul class="menu">
+      <li><a href="#pt" lang="pt-BR" hreflang="pt-BR">Português</a></li>
+      <li><a href="#en" lang="en" hreflang="en">English</a></li>
+      <li><a href="#es" lang="es" hreflang="es">Español</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<main>
+
+<!-- ===================== PORTUGUÊS ===================== -->
+<section class="idioma" id="pt" lang="pt-BR" aria-labelledby="pt-titulo">
+  <p class="etiqueta-idioma">Português (Brasil)</p>
+  <h2 id="pt-titulo">Política de Privacidade do Envelope</h2>
+  <p class="abertura">Esta página explica, em palavras simples, o que o aplicativo Envelope guarda, o que nós conseguimos ler, onde os dados ficam e como apagar tudo.</p>
+
+  <nav aria-label="Páginas">
+    <ul class="menu">
+      <li><a href="index.html#pt">Início</a></li>
+      <li><a href="privacidade.html#pt" aria-current="page">Privacidade</a></li>
+      <li><a href="termos.html#pt">Termos</a></li>
+      <li><a href="suporte.html#pt">Suporte</a></li>
+    </ul>
+  </nav>
+
+  <h3>Quem somos</h3>
+  <p>O Envelope é oferecido por <strong>Emanuel Pools Corp, doing business as Emanuel AI Solutions</strong>, endereço: 9956 Brickhill Dr, Boca Raton, FL 33428, USA. Para qualquer dúvida sobre privacidade, escreva para <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a>.</p>
+
+  <h3>O que é o Envelope</h3>
+  <p>O Envelope é um cofre da família. Nele a família anota onde está cada coisa — contas de banco, apólices de seguro, imóveis, dívidas, documentos, senhas e contatos — para que os parentes consigam agir se alguém morrer ou ficar incapaz. É feito para famílias com vida nos Estados Unidos e no Brasil, em português, inglês e espanhol.</p>
+
+  <h3>O que fica trancado — e nem nós conseguimos ler</h3>
+  <p>No seu aparelho, antes de sair dele, o conteúdo é trancado (cifrado) com <strong>AES-256-GCM</strong>. A chave que tranca é tirada da sua <strong>senha-mestra</strong>, pelo método <strong>scrypt</strong>. O nosso servidor guarda apenas bytes trancados, que ele não consegue ler. Ficam trancados assim:</p>
+  <ul>
+    <li>as senhas;</li>
+    <li>os números completos das contas;</li>
+    <li>os números das apólices;</li>
+    <li>os números de identificação fiscal (como CPF ou SSN);</li>
+    <li><strong>todos</strong> os arquivos e documentos, sem exceção.</li>
+  </ul>
+
+  <h3>Se a senha-mestra se perder</h3>
+  <p>Ninguém — nem a Emanuel AI Solutions — consegue abrir um cofre sem a <strong>senha-mestra</strong> ou sem o <strong>envelope impresso</strong> de emergência (uma folha impressa com um código de recuperação). <strong>Se os dois se perderem, os dados se perdem.</strong></p>
+
+  <h3>O que o servidor consegue ler</h3>
+  <p>Para o aplicativo conseguir somar os totais, a família escolheu deixar alguns dados legíveis no servidor. Esses dados <strong>não</strong> são trancados com a senha-mestra, e nós conseguimos lê-los:</p>
+  <ul>
+    <li>saldos;</li>
+    <li>valores dos bens;</li>
+    <li>valores das parcelas;</li>
+    <li>nomes dos bancos e das instituições;</li>
+    <li>datas;</li>
+    <li>os 4 últimos dígitos das contas;</li>
+    <li>os nomes e e-mails das pessoas com acesso (o dono, o cônjuge e as pessoas convidadas);</li>
+    <li>o e-mail de login e o nome da conta.</li>
+  </ul>
+
+  <h3>Onde os dados ficam</h3>
+  <p>O banco de dados, o login e os arquivos ficam no <strong>Supabase</strong>, na região <strong>us-east-1 (Virgínia, Estados Unidos)</strong>.</p>
+
+  <h3>E-mails de aviso</h3>
+  <p>Avisos de segurança são enviados ao <strong>dono</strong> e ao <strong>cônjuge</strong> em três momentos:</p>
+  <ul>
+    <li>quando alguém pede o acesso de emergência;</li>
+    <li>2 dias antes de esse acesso abrir;</li>
+    <li>quando o acesso abriu.</li>
+  </ul>
+  <p>Eles saem de <strong>avisos@emanuelpool.com</strong>, pelo serviço <strong>Resend</strong>, e trazem só o nome de quem pediu, o nome da família e a data. Não trazem nenhum conteúdo do cofre e nenhum link.</p>
+
+  <h3>Acesso de emergência</h3>
+  <p>Uma pessoa convidada como pessoa de emergência pode pedir acesso ao cofre. O dono e o cônjuge recebem um e-mail e podem recusar. Se ninguém recusar dentro do prazo de espera (o padrão é 15 dias), essa pessoa passa a ver tudo.</p>
+
+  <h3>Pagamentos</h3>
+  <p>A assinatura é vendida só pela App Store (Apple) e pelo Google Play, como compra dentro do app. O pagamento acontece na loja: <strong>o Envelope nunca vê os dados do seu cartão</strong>.</p>
+
+  <h3>O que nós não fazemos</h3>
+  <ul>
+    <li>Não mostramos anúncios.</li>
+    <li>Não vendemos os seus dados.</li>
+    <li>Não usamos ferramentas de análise nem de rastreamento (SDKs de analytics ou tracking).</li>
+    <li>Não usamos os seus dados para treinar inteligência artificial.</li>
+  </ul>
+
+  <h3>Crianças</h3>
+  <p>O Envelope é para adultos. Um menor de idade pode aparecer como dado da família (por exemplo, um filho listado), mas não pode ser pessoa de emergência.</p>
+
+  <h3>Como apagar a conta</h3>
+  <p>No app, no fim da tela inicial (Casa), toque em <strong>“Apagar a conta”</strong>. O app pede a senha de login de novo.</p>
+  <ul>
+    <li>Se você é o <strong>dono</strong>, o cofre inteiro da família e todos os arquivos são apagados na hora, para todos.</li>
+    <li>Se você <strong>não</strong> é o dono, só você sai. O cofre da família continua.</li>
+  </ul>
+  <p>Hoje o banco de dados não guarda cópias de segurança automáticas. Se um dia passar a guardar, cada cópia será apagada pelo fornecedor em no máximo 7 dias. Os arquivos guardados nunca entram nessas cópias.</p>
+  <p><strong>Apagar a conta não cancela a assinatura na loja.</strong> Para cancelar, use os ajustes de assinatura da App Store ou do Google Play.</p>
+
+  <h3>Fale conosco</h3>
+  <p>Emanuel Pools Corp, doing business as Emanuel AI Solutions · 9956 Brickhill Dr, Boca Raton, FL 33428, USA<br>
+  <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
+
+  <a class="link-bloco" href="#topo">↑ Voltar ao topo</a>
+</section>
+
+<!-- ===================== ENGLISH ===================== -->
+<section class="idioma" id="en" lang="en" aria-labelledby="en-titulo">
+  <p class="etiqueta-idioma">English</p>
+  <h2 id="en-titulo">Envelope Privacy Policy</h2>
+  <p class="abertura">This page explains, in plain words, what the Envelope app stores, what we are able to read, where the data lives and how to delete everything.</p>
+
+  <nav aria-label="Pages">
+    <ul class="menu">
+      <li><a href="index.html#en">Home</a></li>
+      <li><a href="privacidade.html#en" aria-current="page">Privacy</a></li>
+      <li><a href="termos.html#en">Terms</a></li>
+      <li><a href="suporte.html#en">Support</a></li>
+    </ul>
+  </nav>
+
+  <h3>Who we are</h3>
+  <p>Envelope is offered by <strong>Emanuel Pools Corp, doing business as Emanuel AI Solutions</strong>, address: 9956 Brickhill Dr, Boca Raton, FL 33428, USA. For any privacy question, write to <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a>.</p>
+
+  <h3>What Envelope is</h3>
+  <p>Envelope is a family vault. In it, the family writes down where everything is — bank accounts, insurance policies, property, debts, documents, passwords and contacts — so relatives can act if someone dies or is incapacitated. It is made for families with a life in the United States and in Brazil, in Portuguese, English and Spanish.</p>
+
+  <h3>What stays locked — and not even we can read</h3>
+  <p>On your device, before it leaves it, the content is locked (encrypted) with <strong>AES-256-GCM</strong>. The key that locks it is derived from your <strong>master password</strong>, using the <strong>scrypt</strong> method. Our server stores only locked bytes, which it cannot read. These are locked this way:</p>
+  <ul>
+    <li>passwords;</li>
+    <li>full account numbers;</li>
+    <li>policy numbers;</li>
+    <li>tax ID numbers (such as SSN or CPF);</li>
+    <li><strong>every</strong> file and document, with no exception.</li>
+  </ul>
+
+  <h3>If the master password is lost</h3>
+  <p>Nobody — not even Emanuel AI Solutions — can open a vault without the <strong>master password</strong> or the printed emergency <strong>envelope</strong> (a printed sheet with a recovery code). <strong>If both are lost, the data is lost.</strong></p>
+
+  <h3>What the server can read</h3>
+  <p>So the app can add up totals, the family chose to keep some data readable on the server. This data is <strong>not</strong> locked with the master password, and we are able to read it:</p>
+  <ul>
+    <li>balances;</li>
+    <li>property values;</li>
+    <li>installment amounts;</li>
+    <li>names of banks and institutions;</li>
+    <li>dates;</li>
+    <li>the last 4 digits of accounts;</li>
+    <li>the names and emails of the people with access (the owner, the spouse and invited people);</li>
+    <li>the login email and the account’s name.</li>
+  </ul>
+
+  <h3>Where the data lives</h3>
+  <p>The database, the login and the files are kept at <strong>Supabase</strong>, in the <strong>us-east-1 region (Virginia, United States)</strong>.</p>
+
+  <h3>Notice emails</h3>
+  <p>Security notices are sent to the <strong>owner</strong> and the <strong>spouse</strong> at three moments:</p>
+  <ul>
+    <li>when someone requests emergency access;</li>
+    <li>2 days before that access opens;</li>
+    <li>when the access has opened.</li>
+  </ul>
+  <p>They are sent from <strong>avisos@emanuelpool.com</strong>, through the <strong>Resend</strong> service, and contain only the requester’s name, the family name and the date. They contain no vault content and no links.</p>
+
+  <h3>Emergency access</h3>
+  <p>A person invited as an emergency person can request access to the vault. The owner and the spouse receive an email and can decline. If nobody declines within the waiting period (15 days by default), that person can see everything.</p>
+
+  <h3>Payments</h3>
+  <p>The subscription is sold only through the App Store (Apple) and Google Play, as an in-app purchase. Payment happens in the store: <strong>Envelope never sees your card details</strong>.</p>
+
+  <h3>What we do not do</h3>
+  <ul>
+    <li>We do not show ads.</li>
+    <li>We do not sell your data.</li>
+    <li>We do not use analytics or tracking tools (analytics or tracking SDKs).</li>
+    <li>We do not use your data to train artificial intelligence.</li>
+  </ul>
+
+  <h3>Children</h3>
+  <p>Envelope is for adults. A minor can appear as family data (for example, a listed child), but cannot be an emergency person.</p>
+
+  <h3>How to delete the account</h3>
+  <p>In the app, at the bottom of the home screen, tap <strong>“Delete the account”</strong>. The app asks for the login password again.</p>
+  <ul>
+    <li>If you are the <strong>owner</strong>, the whole family vault and all files are deleted immediately, for everyone.</li>
+    <li>If you are <strong>not</strong> the owner, only you leave. The family vault stays.</li>
+  </ul>
+  <p>Today the database keeps no automatic backups. If backups are turned on, the provider deletes each one within 7 days at most. Stored files are never part of these backups.</p>
+  <p><strong>Deleting the account does not cancel the store subscription.</strong> To cancel, use the subscription settings of the App Store or Google Play.</p>
+
+  <h3>Contact us</h3>
+  <p>Emanuel Pools Corp, doing business as Emanuel AI Solutions · 9956 Brickhill Dr, Boca Raton, FL 33428, USA<br>
+  <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
+
+  <a class="link-bloco" href="#topo">↑ Back to top</a>
+</section>
+
+<!-- ===================== ESPAÑOL ===================== -->
+<section class="idioma" id="es" lang="es" aria-labelledby="es-titulo">
+  <p class="etiqueta-idioma">Español</p>
+  <h2 id="es-titulo">Política de privacidad de Sobre</h2>
+  <p class="abertura">Esta página explica, con palabras sencillas, qué guarda la aplicación Sobre, qué podemos leer nosotros, dónde quedan los datos y cómo borrarlo todo.</p>
+
+  <nav aria-label="Páginas">
+    <ul class="menu">
+      <li><a href="index.html#es">Inicio</a></li>
+      <li><a href="privacidade.html#es" aria-current="page">Privacidad</a></li>
+      <li><a href="termos.html#es">Términos</a></li>
+      <li><a href="suporte.html#es">Soporte</a></li>
+    </ul>
+  </nav>
+
+  <h3>Quiénes somos</h3>
+  <p>Sobre es ofrecida por <strong>Emanuel Pools Corp, doing business as Emanuel AI Solutions</strong>, dirección: 9956 Brickhill Dr, Boca Raton, FL 33428, USA. Para cualquier duda de privacidad, escriba a <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a>.</p>
+
+  <h3>Qué es Sobre</h3>
+  <p>Sobre es una caja fuerte de la familia. En ella la familia anota dónde está cada cosa — cuentas bancarias, pólizas de seguro, inmuebles, deudas, documentos, contraseñas y contactos — para que los parientes puedan actuar si alguien muere o queda incapacitado. Está hecha para familias con vida en los Estados Unidos y en Brasil, en portugués, inglés y español.</p>
+
+  <h3>Lo que queda cerrado — y ni nosotros podemos leer</h3>
+  <p>En su aparato, antes de salir de él, el contenido se cierra (se cifra) con <strong>AES-256-GCM</strong>. La llave que lo cierra se saca de su <strong>contraseña maestra</strong>, con el método <strong>scrypt</strong>. Nuestro servidor guarda solo bytes cerrados, que no puede leer. Quedan cerrados así:</p>
+  <ul>
+    <li>las contraseñas;</li>
+    <li>los números completos de las cuentas;</li>
+    <li>los números de las pólizas;</li>
+    <li>los números de identificación fiscal (como el SSN o el CPF);</li>
+    <li><strong>todos</strong> los archivos y documentos, sin excepción.</li>
+  </ul>
+
+  <h3>Si se pierde la contraseña maestra</h3>
+  <p>Nadie — ni Emanuel AI Solutions — puede abrir una caja fuerte sin la <strong>contraseña maestra</strong> o sin el <strong>sobre impreso</strong> de emergencia (una hoja impresa con un código de recuperación). <strong>Si se pierden los dos, se pierden los datos.</strong></p>
+
+  <h3>Lo que el servidor sí puede leer</h3>
+  <p>Para que la aplicación pueda sumar los totales, la familia eligió dejar algunos datos legibles en el servidor. Estos datos <strong>no</strong> se cierran con la contraseña maestra, y nosotros podemos leerlos:</p>
+  <ul>
+    <li>saldos;</li>
+    <li>valores de los bienes;</li>
+    <li>montos de las cuotas;</li>
+    <li>nombres de los bancos y de las instituciones;</li>
+    <li>fechas;</li>
+    <li>los 4 últimos dígitos de las cuentas;</li>
+    <li>los nombres y correos de las personas con acceso (el dueño, el cónyuge y las personas invitadas);</li>
+    <li>el correo de inicio de sesión y el nombre de la cuenta.</li>
+  </ul>
+
+  <h3>Dónde quedan los datos</h3>
+  <p>La base de datos, el inicio de sesión y los archivos quedan en <strong>Supabase</strong>, en la región <strong>us-east-1 (Virginia, Estados Unidos)</strong>.</p>
+
+  <h3>Correos de aviso</h3>
+  <p>Los avisos de seguridad se envían al <strong>dueño</strong> y al <strong>cónyuge</strong> en tres momentos:</p>
+  <ul>
+    <li>cuando alguien pide el acceso de emergencia;</li>
+    <li>2 días antes de que ese acceso se abra;</li>
+    <li>cuando el acceso se abrió.</li>
+  </ul>
+  <p>Salen de <strong>avisos@emanuelpool.com</strong>, por el servicio <strong>Resend</strong>, y traen solo el nombre de quien pidió, el nombre de la familia y la fecha. No traen ningún contenido de la caja fuerte ni ningún enlace.</p>
+
+  <h3>Acceso de emergencia</h3>
+  <p>Una persona invitada como persona de emergencia puede pedir acceso a la caja fuerte. El dueño y el cónyuge reciben un correo y pueden rechazarlo. Si nadie lo rechaza dentro del plazo de espera (15 días si no se fija otro), esa persona pasa a ver todo.</p>
+
+  <h3>Pagos</h3>
+  <p>La suscripción se vende solo por la App Store (Apple) y por Google Play, como compra dentro de la aplicación. El pago ocurre en la tienda: <strong>Sobre nunca ve los datos de su tarjeta</strong>.</p>
+
+  <h3>Lo que no hacemos</h3>
+  <ul>
+    <li>No mostramos anuncios.</li>
+    <li>No vendemos sus datos.</li>
+    <li>No usamos herramientas de análisis ni de rastreo (SDK de analytics o tracking).</li>
+    <li>No usamos sus datos para entrenar inteligencia artificial.</li>
+  </ul>
+
+  <h3>Niños</h3>
+  <p>Sobre es para adultos. Un menor de edad puede aparecer como dato de la familia (por ejemplo, un hijo en la lista), pero no puede ser persona de emergencia.</p>
+
+  <h3>Cómo borrar la cuenta</h3>
+  <p>En la aplicación, al final de la pantalla de inicio, toque <strong>“Borrar la cuenta”</strong>. La aplicación vuelve a pedir la contraseña de inicio de sesión.</p>
+  <ul>
+    <li>Si usted es el <strong>dueño</strong>, la caja fuerte entera de la familia y todos los archivos se borran en el acto, para todos.</li>
+    <li>Si usted <strong>no</strong> es el dueño, solo usted sale. La caja fuerte de la familia sigue.</li>
+  </ul>
+  <p>Hoy la base de datos no guarda copias de seguridad automáticas. Si algún día las guarda, el proveedor borrará cada copia en un máximo de 7 días. Los archivos guardados nunca entran en esas copias.</p>
+  <p><strong>Borrar la cuenta no cancela la suscripción en la tienda.</strong> Para cancelarla, use los ajustes de suscripción de la App Store o de Google Play.</p>
+
+  <h3>Contáctenos</h3>
+  <p>Emanuel Pools Corp, doing business as Emanuel AI Solutions · 9956 Brickhill Dr, Boca Raton, FL 33428, USA<br>
+  <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
+
+  <a class="link-bloco" href="#topo">↑ Volver arriba</a>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p>Emanuel AI Solutions · envelope.emanuelpools.com</p>
+</footer>
+
+</div>
+</body>
+</html>
