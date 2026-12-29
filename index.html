@@ -3,95 +3,219 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<title>Envelope · Sobre</title>
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="estilo.css">
+<title>Family Envelope: onde está tudo, para o pior dia da sua família</title>
+<meta name="description" content="Family Envelope keeps, in one place, where your accounts, insurance, documents and passwords are. On the worst day, your family opens it and knows what to do first.">
+<meta name="theme-color" content="#f7f4ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -64 366 366'%3E%3Crect width='366' height='238' rx='38' fill='%232f6b5f'/%3E%3Cpath d='M-6 34 183 143 372 34' fill='none' stroke='%23f7f4ef' stroke-width='22'/%3E%3C/svg%3E">
+<script>(function(){var raiz=document.documentElement;function escolher(){var pedido=location.hash.slice(1);if(["pt","en","es"].indexOf(pedido)<0){pedido="en";var lista=navigator.languages||[navigator.language||"en"];for(var ordem=0;ordem<lista.length;ordem++){var curto=lista[ordem].slice(0,2).toLowerCase();if(["pt","en","es"].indexOf(curto)>=0){pedido=curto;break}}}raiz.dataset.idioma=pedido;var parte=document.getElementById(pedido);if(parte){raiz.lang=parte.lang;document.title=parte.dataset.titulo}}escolher();document.addEventListener("DOMContentLoaded",escolher);addEventListener("hashchange",function(){escolher();scrollTo(0,0)})})()</script>
+<style>
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fontes/Inter-400.ttf)}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fontes/Inter-600.ttf)}
+@font-face{font-family:"Source Serif 4";font-weight:600;font-display:swap;src:url(fontes/SourceSerif4-600.ttf)}
+:root{color-scheme:light;--papel:#f7f4ef;--tinta:#1c1a17;--media:#514a40;--fraca:#6b6459;--verde:#2f6b5f;--escuro:#1f4a41;--borda:#e3dcd1;--forte:#857b6d}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.125rem/1.56 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:break-word}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.marca,.valor{font-family:"Source Serif 4",Georgia,serif;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(min(2.3rem,11.5vw),5.2vw,3.875rem);line-height:1.06;letter-spacing:-.02em}
+h2{font-size:clamp(min(1.875rem,10vw),4.2vw,2.875rem);line-height:1.12;letter-spacing:-.015em}
+h3{font-size:min(1.375rem,9vw);line-height:1.3}
+p{color:var(--media)}
+a{color:var(--verde)}a:hover{color:var(--escuro)}
+a:focus-visible{outline:3px solid var(--verde);outline-offset:2px}
+.verde a:focus-visible{outline-color:var(--papel)}
+.faixa{max-width:72.5rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+.topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1.5rem;padding-top:1rem;padding-bottom:1rem}
+.marca{display:flex;align-items:center;gap:.75rem;font-size:1.375rem;line-height:1.2;color:var(--tinta)}
+.marca svg{width:44px;height:29px;flex-shrink:0}
+.linguas{display:flex;gap:2px}
+.linguas a{min-width:44px;min-height:44px;padding:0 .75rem;display:flex;align-items:center;justify-content:center;border-radius:999px;font-size:.8125rem;font-weight:600;letter-spacing:.12em;text-decoration:none;color:var(--fraca)}
+.linguas a[aria-current]{background:var(--tinta);color:var(--papel)}
+.linguas abbr{text-decoration:none}
+.direita{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.entrar{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.625rem 1.25rem;border:1.5px solid var(--verde);border-radius:14px;font-size:1rem;line-height:1.3;font-weight:600;text-decoration:none;text-align:center}
+.entrar.cheio{background:var(--verde);color:#fff}.entrar.cheio:hover{background:var(--escuro);color:#fff}
+.computador{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem 2.5rem;margin-top:2.5rem;padding:1.5rem;background:#fff;border:1px solid var(--borda);border-radius:20px}
+.computador div{flex:1 1 min(100%,20rem);min-width:0}.computador p{margin-top:.375rem;max-width:36em;font-size:1.0625rem}
+.heroi,.lado{display:flex;flex-wrap:wrap;align-items:center;gap:3rem clamp(2rem,6vw,5rem)}
+.heroi{padding-top:clamp(1.75rem,4vw,3.5rem)}
+.heroi>*,.lado>*{flex:1 1 min(100%,21.25rem);min-width:0}
+.alto{align-items:flex-start;row-gap:1.5rem}
+.fala{display:flex;flex-direction:column;align-items:flex-start;gap:1.25rem}
+.fala p{max-width:36em}
+.baixar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;color:var(--media);font-size:1rem}
+.selo{display:block}.selo-en{margin:-10px 0 -10px -13px}.selo-en img{width:216px}
+.selo img{display:block;width:189px;max-width:100%;height:auto}
+.miudo{font-size:.9375rem;color:var(--fraca)}
+.saindo{position:relative;max-width:480px;height:590px;margin:0 auto;overflow:hidden}
+.saindo svg{position:absolute;inset:0;width:100%;height:100%}
+.fone{display:block;width:100%;max-width:330px;height:auto;border:9px solid var(--tinta);border-radius:40px;background:var(--papel)}
+.saindo .fone{position:absolute;top:0;left:0;right:0;margin:0 auto;width:calc(100% - 24px)}
+.centro{display:flex;justify-content:center}
+.bloco{padding-top:clamp(3.5rem,8vw,6.5rem);padding-bottom:clamp(3.5rem,8vw,6.5rem)}
+.cabeca{display:flex;flex-direction:column;gap:1.125rem}
+.lista,.cartoes{display:grid;margin-top:2.5rem}
+.lista{grid-template-columns:repeat(auto-fit,minmax(min(100%,17.5rem),1fr));column-gap:2.5rem}
+.lista div{border-top:1px solid var(--forte);padding:1.25rem 0}
+.lista p,.cartoes p{margin-top:.375rem;font-size:1.0625rem}
+.cartoes{grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.25rem}
+.cartoes div{background:#fff;border:1px solid var(--borda);border-radius:20px;padding:1.25rem}
+.escuro{background:var(--escuro)}.verde{background:var(--verde)}
+.escuro h2,.escuro p,.verde h2,.verde h3,.verde p{color:var(--papel)}
+.traco{border-top:1px solid var(--forte)}
+.valor{font-size:clamp(2.75rem,6vw,4.25rem);line-height:1;letter-spacing:-.02em}
+.valor span{font-size:1.5rem;letter-spacing:0}
+footer{padding-top:2.5rem!important;padding-bottom:3.5rem!important}
+footer p{max-width:46em;font-size:.9375rem}
+footer nav{display:flex;flex-wrap:wrap;gap:0 1.625rem;margin:.75rem 0}
+footer nav a{min-height:44px;display:flex;align-items:center;font-size:.9375rem;font-weight:600}
+.idioma{display:none}
+html:not([data-idioma]) #pt,html[data-idioma=pt] #pt,html[data-idioma=en] #en,html[data-idioma=es] #es{display:block}
+html:not([data-idioma]):has(#en:target,#es:target) #pt{display:none}
+.idioma:target{display:block}
+</style>
 </head>
 <body>
-<div class="pagina" id="topo">
-
-<header>
-  <p class="marca">Emanuel AI Solutions</p>
-  <h1><span lang="pt-BR">Envelope</span> <span class="separador" aria-hidden="true">·</span> <span lang="es">Sobre</span></h1>
-  <nav aria-label="Idioma · Language · Idioma">
-    <ul class="menu">
-      <li><a href="#pt" lang="pt-BR" hreflang="pt-BR">Português</a></li>
-      <li><a href="#en" lang="en" hreflang="en">English</a></li>
-      <li><a href="#es" lang="es" hreflang="es">Español</a></li>
-    </ul>
-  </nav>
+<div class="idioma" id="pt" lang="pt-BR" data-titulo="Family Envelope: onde está tudo, para o pior dia da sua família">
+<header class="faixa topo">
+  <p class="marca"><svg aria-hidden="true" viewBox="0 0 366 238"><rect width="366" height="238" rx="38" fill="#2f6b5f"/><path d="M-6 34 L183 143 L372 34" fill="none" stroke="#f7f4ef" stroke-width="22"/><circle cx="183" cy="138" r="54" fill="#f7f4ef"/><circle cx="183" cy="138" r="39" fill="#2f6b5f"/></svg>Family Envelope</p>
+  <div class="direita"><nav class="linguas" aria-label="Idioma · Language · Idioma"><a href="#pt" lang="pt-BR" hreflang="pt-BR" aria-current="true"><abbr title="Português">PT</abbr></a><a href="#en" lang="en" hreflang="en"><abbr title="English">EN</abbr></a><a href="#es" lang="es" hreflang="es"><abbr title="Español">ES</abbr></a></nav></div>
 </header>
-
-
 <main>
-
-<!-- ===================== PORTUGUÊS ===================== -->
-<section class="idioma" id="pt" lang="pt-BR" aria-labelledby="pt-titulo">
-  <p class="etiqueta-idioma">Português (Brasil)</p>
-  <h2 id="pt-titulo">Envelope: o cofre da família</h2>
-  <p class="abertura">O Envelope guarda onde está cada coisa da família — contas de banco, apólices de seguro, imóveis, dívidas, documentos, senhas e contatos — para que os parentes consigam agir se alguém morrer ou ficar incapaz.</p>
-  <p>É feito para famílias com vida nos Estados Unidos e no Brasil, e funciona em português, inglês e espanhol.</p>
-  <p>O conteúdo sensível é trancado (cifrado) no seu próprio aparelho antes de sair dele. Nem nós conseguimos ler as senhas, os números completos e os arquivos que você guarda.</p>
-
-  <p class="menu-titulo">Leia também</p>
-  <ul class="menu">
-    <li><a href="privacidade.html#pt">Política de Privacidade</a></li>
-    <li><a href="termos.html#pt">Termos de Uso</a></li>
-    <li><a href="suporte.html#pt">Suporte</a></li>
-  </ul>
-
-  <p>Quem oferece o Envelope: Emanuel Pools Corp, doing business as Emanuel AI Solutions, 9956 Brickhill Dr, Boca Raton, FL 33428, USA.<br>
-  Ajuda: <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
-  <a class="link-bloco" href="#topo">↑ Voltar ao topo</a>
+<section class="faixa heroi">
+  <div class="fala">
+    <h1>Se você faltasse amanhã, sua família saberia onde está tudo?</h1>
+    <p>O Family Envelope guarda, num lugar só, onde estão as contas, os seguros, os documentos e as senhas. No pior dia, a sua família abre e sabe o que fazer primeiro.</p>
+    <div class="baixar"><a class="selo selo-pt" href="https://play.google.com/store/apps/details?id=com.emanuelpools.familyenvelope&amp;hl=pt_BR"><img src="img/google-play-pt.png" alt="Disponível no Google Play" width="646" height="250"></a><strong>iPhone: em breve</strong></div>
+    <p class="miudo">14 dias grátis. Depois, US$ 79 por ano para a família inteira. No Brasil, R$ 99,90.</p>
+  </div>
+  <div class="saindo">
+    <svg aria-hidden="true" viewBox="0 0 480 590" preserveAspectRatio="none"><path d="M0 330 L240 150 L480 330 V500 H0 Z" fill="#1f4a41"/></svg>
+    <img class="fone" src="img/casa-pt.webp" alt="Tela inicial do app: o que fazer primeiro, dinheiro, seguros e bens da família" width="540" height="960">
+    <svg aria-hidden="true" viewBox="0 0 480 590" preserveAspectRatio="none"><path d="M0 330 L240 436 L480 330 V566 Q480 590 456 590 H24 Q0 590 0 566 Z" fill="#2f6b5f"/></svg>
+  </div>
 </section>
-
-<!-- ===================== ENGLISH ===================== -->
-<section class="idioma" id="en" lang="en" aria-labelledby="en-titulo">
-  <p class="etiqueta-idioma">English</p>
-  <h2 id="en-titulo">Envelope: the family vault</h2>
-  <p class="abertura">Envelope keeps track of where everything in the family is — bank accounts, insurance policies, property, debts, documents, passwords and contacts — so relatives can act if someone dies or is incapacitated.</p>
-  <p>It is made for families with a life in the United States and in Brazil, and it works in Portuguese, English and Spanish.</p>
-  <p>Sensitive content is locked (encrypted) on your own device before it leaves it. Not even we can read the passwords, the full numbers and the files you store.</p>
-
-  <p class="menu-titulo">Read also</p>
-  <ul class="menu">
-    <li><a href="privacidade.html#en">Privacy Policy</a></li>
-    <li><a href="termos.html#en">Terms of Use</a></li>
-    <li><a href="suporte.html#en">Support</a></li>
-  </ul>
-
-  <p>Envelope is offered by: Emanuel Pools Corp, doing business as Emanuel AI Solutions, 9956 Brickhill Dr, Boca Raton, FL 33428, USA.<br>
-  Help: <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
-  <a class="link-bloco" href="#topo">↑ Back to top</a>
+<section class="faixa bloco">
+  <div class="cabeca"><h2>O que você deixa guardado</h2><p>Você anota uma vez, com calma. Quando algo muda, é só atualizar.</p></div>
+  <div class="lista"><div><h3>Dinheiro</h3><p>Em quais bancos estão as contas, nos Estados Unidos e no Brasil.</p></div><div><h3>Seguros</h3><p>Cada apólice, quem recebe e para onde ligar.</p></div><div><h3>Bens</h3><p>Casa, carros e empresa, com os papéis de cada um.</p></div><div><h3>Dívidas</h3><p>Quais parcelas não podem parar e de qual conta saem.</p></div><div><h3>Documentos</h3><p>A foto do papel e o lugar onde está o original.</p></div><div><h3>Senhas e contatos</h3><p>Como entrar e quem ajuda: contador, advogado, corretor.</p></div></div>
 </section>
-
-<!-- ===================== ESPAÑOL ===================== -->
-<section class="idioma" id="es" lang="es" aria-labelledby="es-titulo">
-  <p class="etiqueta-idioma">Español</p>
-  <h2 id="es-titulo">Sobre: la caja fuerte de la familia</h2>
-  <p class="abertura">Sobre guarda dónde está cada cosa de la familia — cuentas bancarias, pólizas de seguro, inmuebles, deudas, documentos, contraseñas y contactos — para que los parientes puedan actuar si alguien muere o queda incapacitado.</p>
-  <p>Está hecha para familias con vida en los Estados Unidos y en Brasil, y funciona en portugués, inglés y español.</p>
-  <p>El contenido sensible se cierra (se cifra) en su propio aparato antes de salir de él. Ni nosotros podemos leer las contraseñas, los números completos y los archivos que usted guarda.</p>
-
-  <p class="menu-titulo">Lea también</p>
-  <ul class="menu">
-    <li><a href="privacidade.html#es">Política de privacidad</a></li>
-    <li><a href="termos.html#es">Términos de uso</a></li>
-    <li><a href="suporte.html#es">Soporte</a></li>
-  </ul>
-
-  <p>Quien ofrece Sobre: Emanuel Pools Corp, doing business as Emanuel AI Solutions, 9956 Brickhill Dr, Boca Raton, FL 33428, USA.<br>
-  Ayuda: <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
-  <a class="link-bloco" href="#topo">↑ Volver arriba</a>
+<div class="escuro"><section class="faixa bloco lado">
+  <div class="fala"><h2>No pior dia, ninguém precisa adivinhar</h2><p>O app monta uma lista curta com o que você guardou. A primeira coisa é o que mais se perde deixando para depois: quase sempre, ligar para o seguro de vida.</p><p>Depois vêm as contas que não podem parar e as pessoas que resolvem o resto.</p></div>
+  <div class="centro"><img class="fone" src="img/primeiro-pt.webp" alt="Tela “O Envelope está aberto”: o primeiro passo é ligar para a seguradora de vida" width="540" height="960" loading="lazy"></div>
+</section></div>
+<section class="faixa bloco">
+  <h2>Quem abre, você escolhe</h2>
+  <div class="cartoes"><div><h3>A família</h3><p>Marido, esposa e filhos entram com a senha deles. Você decide quem vê e quem também pode mudar.</p></div><div><h3>A folha impressa</h3><p>Um código no papel, para guardar no cofre de casa. Se você esquecer a senha-mestra, é ele que abre.</p></div></div>
 </section>
-
+<div class="traco"><section class="faixa bloco lado alto">
+  <h2>Nem nós conseguimos ler</h2>
+  <div class="fala"><p>Senhas, números completos das contas e todos os arquivos são trancados no seu aparelho antes de sair dele. A chave é a sua senha-mestra, e ela não fica com a gente.</p><p>Por isso a folha impressa é tão importante: se a senha-mestra e a folha se perderem, não temos como abrir para você.</p></div>
+</section></div>
+<div class="verde"><section class="faixa bloco lado">
+  <div class="fala"><h2>Uma assinatura para a família inteira</h2><p>Só paga quem criou o Envelope. Quem você convida entra sem pagar nada.</p><a class="selo selo-pt" href="https://play.google.com/store/apps/details?id=com.emanuelpools.familyenvelope&amp;hl=pt_BR"><img src="img/google-play-pt.png" alt="Disponível no Google Play" width="646" height="250"></a></div>
+  <div class="fala"><p class="valor">US$ 79 <span>por ano</span></p><h3>No Brasil, R$ 99,90 por ano</h3><p>Os primeiros 14 dias são grátis. Depois, a loja cobra e renova a cada ano. Dá para cancelar na loja até 24 horas antes de o teste acabar.</p><p><strong>Se a assinatura acabar, a família continua abrindo e lendo tudo.</strong> Só não dá para acrescentar nem mudar até renovar.</p></div>
+</section></div>
 </main>
-
-<footer class="rodape">
-  <p>Emanuel AI Solutions · envelope.emanuelpools.com</p>
+<footer class="faixa">
+  <p>O Family Envelope não dá conselho jurídico, fiscal nem financeiro. Ele não substitui testamento, trust, procuração nem os beneficiários indicados no banco e na seguradora. As telas mostram uma família inventada.</p>
+  <nav aria-label="Páginas de apoio"><a href="privacidade.html#pt">Política de Privacidade</a><a href="termos.html#pt">Termos de Uso</a><a href="suporte.html#pt">Suporte</a></nav>
+  <p class="miudo">Emanuel Pools Corp, doing business as Emanuel AI Solutions. 9956 Brickhill Dr, Boca Raton, FL 33428, USA. <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
 </footer>
+</div>
 
+<div class="idioma" id="en" lang="en" data-titulo="Family Envelope: where everything is, for your family’s worst day">
+<header class="faixa topo">
+  <p class="marca"><svg aria-hidden="true" viewBox="0 0 366 238"><rect width="366" height="238" rx="38" fill="#2f6b5f"/><path d="M-6 34 L183 143 L372 34" fill="none" stroke="#f7f4ef" stroke-width="22"/><circle cx="183" cy="138" r="54" fill="#f7f4ef"/><circle cx="183" cy="138" r="39" fill="#2f6b5f"/></svg>Family Envelope</p>
+  <div class="direita"><nav class="linguas" aria-label="Idioma · Language · Idioma"><a href="#pt" lang="pt-BR" hreflang="pt-BR"><abbr title="Português">PT</abbr></a><a href="#en" lang="en" hreflang="en" aria-current="true"><abbr title="English">EN</abbr></a><a href="#es" lang="es" hreflang="es"><abbr title="Español">ES</abbr></a></nav></div>
+</header>
+<main>
+<section class="faixa heroi">
+  <div class="fala">
+    <h1>If you were gone tomorrow, would your family know where everything is?</h1>
+    <p>Family Envelope keeps, in one place, where your accounts, insurance, documents and passwords are. On the worst day, your family opens it and knows what to do first.</p>
+    <div class="baixar"><a class="selo selo-en" href="https://play.google.com/store/apps/details?id=com.emanuelpools.familyenvelope&amp;hl=en_US"><img src="img/google-play-en.png" alt="Get it on Google Play" width="646" height="250"></a><strong>iPhone: coming soon</strong></div>
+    <p class="miudo">14 days free. Then US$ 79 a year for the whole family. In Brazil, R$ 99.90.</p>
+  </div>
+  <div class="saindo">
+    <svg aria-hidden="true" viewBox="0 0 480 590" preserveAspectRatio="none"><path d="M0 330 L240 150 L480 330 V500 H0 Z" fill="#1f4a41"/></svg>
+    <img class="fone" src="img/casa-en.webp" alt="App home screen: what to do first, money, insurance and the family’s property" width="540" height="960">
+    <svg aria-hidden="true" viewBox="0 0 480 590" preserveAspectRatio="none"><path d="M0 330 L240 436 L480 330 V566 Q480 590 456 590 H24 Q0 590 0 566 Z" fill="#2f6b5f"/></svg>
+  </div>
+</section>
+<section class="faixa bloco">
+  <div class="cabeca"><h2>What you leave in it</h2><p>You write it down once, without rushing. When something changes, just update it.</p></div>
+  <div class="lista"><div><h3>Money</h3><p>Which banks hold your accounts, in the United States and in Brazil.</p></div><div><h3>Insurance</h3><p>Each policy, who gets it and where to call.</p></div><div><h3>Property</h3><p>Home, cars and business, with the papers for each one.</p></div><div><h3>Debts</h3><p>Which payments cannot stop, and which account they come from.</p></div><div><h3>Documents</h3><p>A photo of the paper and where the original is.</p></div><div><h3>Passwords and contacts</h3><p>How to get in and who can help: accountant, lawyer, broker.</p></div></div>
+</section>
+<div class="escuro"><section class="faixa bloco lado">
+  <div class="fala"><h2>On the worst day, nobody has to guess</h2><p>The app builds a short list from what you saved. First comes what costs the most to put off: almost always, calling the life insurer.</p><p>Then come the bills that cannot stop and the people who can sort out the rest.</p></div>
+  <div class="centro"><img class="fone" src="img/primeiro-en.webp" alt="“The Envelope is open” screen: the first step is to call the life insurer" width="540" height="960" loading="lazy"></div>
+</section></div>
+<section class="faixa bloco">
+  <h2>You choose who opens it</h2>
+  <div class="cartoes"><div><h3>Your family</h3><p>Your spouse and children come in with their own password. You decide who can see and who can also make changes.</p></div><div><h3>The printed sheet</h3><p>A code on paper, to keep in the safe at home. If you forget the master password, this is what opens it.</p></div></div>
+</section>
+<div class="traco"><section class="faixa bloco lado alto">
+  <h2>Not even we can read it</h2>
+  <div class="fala"><p>Passwords, full account numbers and every file are locked on your device before they leave it. The key is your master password, and we never have it.</p><p>That is why the printed sheet matters so much: if both the master password and the sheet are lost, we have no way to open it for you.</p></div>
+</section></div>
+<div class="verde"><section class="faixa bloco lado">
+  <div class="fala"><h2>One subscription for the whole family</h2><p>Only the person who created the Envelope pays. The people you invite pay nothing.</p><a class="selo selo-en" href="https://play.google.com/store/apps/details?id=com.emanuelpools.familyenvelope&amp;hl=en_US"><img src="img/google-play-en.png" alt="Get it on Google Play" width="646" height="250"></a></div>
+  <div class="fala"><p class="valor">US$ 79 <span>a year</span></p><h3>In Brazil, R$ 99.90 a year</h3><p>The first 14 days are free. After that, the store charges you and renews every year. You can cancel in the store up to 24 hours before the trial ends.</p><p><strong>If the subscription ends, your family can still open and read everything.</strong> They just can’t add or change anything until it is renewed.</p></div>
+</section></div>
+</main>
+<footer class="faixa">
+  <p>Family Envelope does not give legal, tax or financial advice. It does not replace a will, a trust, a power of attorney or the beneficiaries named at your bank and insurer. The screens show an invented family.</p>
+  <nav aria-label="Support pages"><a href="privacidade.html#en">Privacy Policy</a><a href="termos.html#en">Terms of Use</a><a href="suporte.html#en">Support</a></nav>
+  <p class="miudo">Emanuel Pools Corp, doing business as Emanuel AI Solutions. 9956 Brickhill Dr, Boca Raton, FL 33428, USA. <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
+</footer>
+</div>
+
+<div class="idioma" id="es" lang="es" data-titulo="Family Envelope: dónde está todo, para el peor día de su familia">
+<header class="faixa topo">
+  <p class="marca"><svg aria-hidden="true" viewBox="0 0 366 238"><rect width="366" height="238" rx="38" fill="#2f6b5f"/><path d="M-6 34 L183 143 L372 34" fill="none" stroke="#f7f4ef" stroke-width="22"/><circle cx="183" cy="138" r="54" fill="#f7f4ef"/><circle cx="183" cy="138" r="39" fill="#2f6b5f"/></svg>Family Envelope</p>
+  <div class="direita"><nav class="linguas" aria-label="Idioma · Language · Idioma"><a href="#pt" lang="pt-BR" hreflang="pt-BR"><abbr title="Português">PT</abbr></a><a href="#en" lang="en" hreflang="en"><abbr title="English">EN</abbr></a><a href="#es" lang="es" hreflang="es" aria-current="true"><abbr title="Español">ES</abbr></a></nav></div>
+</header>
+<main>
+<section class="faixa heroi">
+  <div class="fala">
+    <h1>Si usted faltara mañana, ¿su familia sabría dónde está todo?</h1>
+    <p>Family Envelope guarda, en un solo lugar, dónde están las cuentas, los seguros, los documentos y las contraseñas. En el peor día, su familia lo abre y sabe qué hacer primero.</p>
+    <div class="baixar"><a class="selo selo-es" href="https://play.google.com/store/apps/details?id=com.emanuelpools.familyenvelope&amp;hl=es_419"><img src="img/google-play-es.png" alt="Descargar en Google Play" width="646" height="250"></a><strong>iPhone: próximamente</strong></div>
+    <p class="miudo">14 días gratis. Después, US$ 79 al año para toda la familia. En Brasil, R$ 99,90.</p>
+  </div>
+  <div class="saindo">
+    <svg aria-hidden="true" viewBox="0 0 480 590" preserveAspectRatio="none"><path d="M0 330 L240 150 L480 330 V500 H0 Z" fill="#1f4a41"/></svg>
+    <img class="fone" src="img/casa-es.webp" alt="Pantalla inicial de la aplicación: qué hacer primero, dinero, seguros y bienes de la familia" width="540" height="960">
+    <svg aria-hidden="true" viewBox="0 0 480 590" preserveAspectRatio="none"><path d="M0 330 L240 436 L480 330 V566 Q480 590 456 590 H24 Q0 590 0 566 Z" fill="#2f6b5f"/></svg>
+  </div>
+</section>
+<section class="faixa bloco">
+  <div class="cabeca"><h2>Lo que usted deja guardado</h2><p>Usted lo anota una vez, con calma. Cuando algo cambia, solo lo actualiza.</p></div>
+  <div class="lista"><div><h3>Dinero</h3><p>En qué bancos están las cuentas, en Estados Unidos y en Brasil.</p></div><div><h3>Seguros</h3><p>Cada póliza, quién la recibe y a dónde llamar.</p></div><div><h3>Bienes</h3><p>Casa, autos y empresa, con los papeles de cada uno.</p></div><div><h3>Deudas</h3><p>Qué cuotas no pueden parar y de qué cuenta salen.</p></div><div><h3>Documentos</h3><p>La foto del papel y el lugar donde está el original.</p></div><div><h3>Contraseñas y contactos</h3><p>Cómo entrar y quién ayuda: contador, abogado, corredor.</p></div></div>
+</section>
+<div class="escuro"><section class="faixa bloco lado">
+  <div class="fala"><h2>En el peor día, nadie tiene que adivinar</h2><p>La aplicación arma una lista corta con lo que usted guardó. Lo primero es lo que más se pierde al dejarlo para después: casi siempre, llamar al seguro de vida.</p><p>Después vienen las cuentas que no pueden parar y las personas que resuelven el resto.</p></div>
+  <div class="centro"><img class="fone" src="img/primeiro-es.webp" alt="Pantalla “El Envelope está abierto”: el primer paso es llamar a la aseguradora de vida" width="540" height="960" loading="lazy"></div>
+</section></div>
+<section class="faixa bloco">
+  <h2>Usted elige quién lo abre</h2>
+  <div class="cartoes"><div><h3>La familia</h3><p>Su cónyuge y sus hijos entran con su propia contraseña. Usted decide quién ve y quién también puede cambiar algo.</p></div><div><h3>La hoja impresa</h3><p>Un código en papel, para guardar en la caja fuerte de la casa. Si usted olvida la contraseña maestra, es lo que lo abre.</p></div></div>
+</section>
+<div class="traco"><section class="faixa bloco lado alto">
+  <h2>Ni nosotros podemos leerlo</h2>
+  <div class="fala"><p>Las contraseñas, los números completos de las cuentas y todos los archivos se cierran con llave en su aparato antes de salir de él. La llave es su contraseña maestra, y nosotros no la tenemos.</p><p>Por eso la hoja impresa es tan importante: si se pierden la contraseña maestra y la hoja, no tenemos cómo abrirlo por usted.</p></div>
+</section></div>
+<div class="verde"><section class="faixa bloco lado">
+  <div class="fala"><h2>Una suscripción para toda la familia</h2><p>Solo paga quien creó el Envelope. Las personas que usted invita entran sin pagar nada.</p><a class="selo selo-es" href="https://play.google.com/store/apps/details?id=com.emanuelpools.familyenvelope&amp;hl=es_419"><img src="img/google-play-es.png" alt="Descargar en Google Play" width="646" height="250"></a></div>
+  <div class="fala"><p class="valor">US$ 79 <span>al año</span></p><h3>En Brasil, R$ 99,90 al año</h3><p>Los primeros 14 días son gratis. Después, la tienda cobra y renueva cada año. Puede cancelar en la tienda hasta 24 horas antes de que termine la prueba.</p><p><strong>Si la suscripción termina, la familia sigue abriendo y leyendo todo.</strong> Solo no se puede agregar ni cambiar nada hasta renovar.</p></div>
+</section></div>
+</main>
+<footer class="faixa">
+  <p>Family Envelope no da consejo legal, fiscal ni financiero. No reemplaza un testamento, un fideicomiso, un poder notarial ni los beneficiarios designados en el banco y la aseguradora. Las pantallas muestran una familia inventada.</p>
+  <nav aria-label="Páginas de apoyo"><a href="privacidade.html#es">Política de privacidad</a><a href="termos.html#es">Términos de uso</a><a href="suporte.html#es">Soporte</a></nav>
+  <p class="miudo">Emanuel Pools Corp, doing business as Emanuel AI Solutions. 9956 Brickhill Dr, Boca Raton, FL 33428, USA. <a href="mailto:support@emanuelpool.com">support@emanuelpool.com</a></p>
+</footer>
 </div>
 </body>
 </html>
